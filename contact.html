@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>聯絡我們 | 中薈環保服務有限公司</title>
+  <meta name="description" content="聯絡中薈環保服務有限公司 - 電話、電郵、地址、WhatsApp。" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true"></span>
+        <span>中薈環保服務</span>
+      </a>
+      <nav class="nav-links" aria-label="主導航">
+        <a href="index.html">首頁</a>
+        <a href="services.html">服務項目</a>
+        <a href="quote.html">免費報價</a>
+        <a href="about.html">關於我們</a>
+        <a class="active" href="contact.html">聯絡我們</a>
+        <button class="btn" type="button" data-open-cookie-settings>Cookie設定</button>
+      </nav>
+      <button class="mobile-menu-btn" type="button" aria-label="開啟選單">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h1>聯絡我們</h1>
+
+    <div class="hero-grid">
+      <div class="card pad">
+        <h2>發送訊息</h2>
+        <form method="post" action="api/submit_contact.php">
+          <label for="name">姓名 *</label>
+          <input id="name" name="name" required autocomplete="name" placeholder="您的姓名" />
+
+          <label for="phone">電話 *</label>
+          <input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="聯絡電話" />
+
+          <label for="email">電郵</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="電郵地址（可選）" />
+
+          <label for="subject">主題</label>
+          <select id="subject" name="subject">
+            <option value="quote">報價查詢</option>
+            <option value="service">服務查詢</option>
+            <option value="feedback">意見反饋</option>
+            <option value="complaint">投訴</option>
+            <option value="other">其他</option>
+          </select>
+
+          <label for="message">訊息內容 *</label>
+          <textarea id="message" name="message" rows="6" required placeholder="請輸入您的查詢或留言..."></textarea>
+
+          <div class="spacer"></div>
+          <button class="btn primary" type="submit">發送訊息</button>
+        </form>
+      </div>
+
+      <div class="card pad">
+        <h2>聯絡資料</h2>
+        
+        <h3>📞 電話</h3>
+        <p><a href="tel:+85239570978" class="contact-link">3957 0978</a></p>
+        
+        <h3>📱 手提 / WhatsApp</h3>
+        <p><a href="tel:+85252236385" class="contact-link">5223 6385</a></p>
+        <a class="btn" href="https://wa.me/85252236385" target="_blank">💬 WhatsApp 查詢</a>
+
+        <div class="spacer"></div>
+
+        <h3>📠 傳真</h3>
+        <p class="muted">3013 9820</p>
+
+        <h3>📧 電郵</h3>
+        <p><a href="mailto:chunghui82@yahoo.com.hk">chunghui82@yahoo.com.hk</a></p>
+
+        <hr class="sep" />
+
+        <h3>📍 地址</h3>
+        <p class="muted">
+          香港九龍觀塘鯉魚門道2號<br>
+          新城工商中心13樓13室
+        </p>
+        <p class="muted">Unit 13, 13/F, New City Centre, 2 Lei Yue Mun Road, Kwun Tong, Kowloon</p>
+
+        <hr class="sep" />
+
+        <h3>🕐 營業時間</h3>
+        <ul class="list">
+          <li>星期一至五：08:00 - 18:00</li>
+          <li>星期六：08:00 - 13:00</li>
+          <li>星期日及公眾假期：休息</li>
+        </ul>
+
+        <hr class="sep" />
+
+        <h3>🚇 交通</h3>
+        <p class="muted">港鐵觀塘站 B3 出口，步行約5分鐘</p>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="card pad">
+      <h2>地圖</h2>
+      <p class="muted">九龍觀塘鯉魚門道2號新城工商中心</p>
+      <div class="map-placeholder">
+        <!-- 如需嵌入Google地圖，請在此處加入iframe -->
+        <p class="muted" style="text-align:center; padding: 40px 0;">
+          [Google地圖嵌入位置]<br>
+          <a href="https://maps.google.com/?q=新城工商中心,觀塘" target="_blank" class="btn">在Google地圖查看</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <a href="privacy.html">私隱政策</a>
+      <a href="cookies.html">Cookie政策</a>
+      <a href="terms.html">條款及細則</a>
+    </div>
+    <p class="muted">© <span id="year"></span> 中薈環保服務有限公司 版權所有</p>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</footer>
+
+<div class="cookie-banner" data-cookie-banner>
+  <div class="cookie-inner card">
+    <div>
+      <strong>Cookie 使用通知</strong>
+      <div class="muted">我們使用必要的Cookie及（可選）分析Cookie來改善網站。</div>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn" type="button" data-open-cookie-settings>設定偏好</button>
+      <button class="btn" type="button" data-reject-all>拒絕</button>
+      <button class="btn primary" type="button" data-accept-all>全部接受</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" data-cookie-modal aria-hidden="true">
+  <div class="modal-panel card pad">
+    <div class="modal-header">
+      <h2>Cookie 偏好設定</h2>
+      <button class="btn" type="button" data-close-cookie-settings>關閉</button>
+    </div>
+    <div class="toggle">
+      <input type="checkbox" checked disabled />
+      <div><strong>必要Cookie</strong><div class="muted">網站基本功能所需。</div></div>
+    </div>
+    <div class="toggle">
+      <input id="cookie-analytics" type="checkbox" />
+      <div><strong>分析Cookie</strong><div class="muted">幫助我們改善網站。</div></div>
+    </div>
+    <div class="row" style="margin-top:12px;">
+      <button class="btn" type="button" data-reject-all>全部拒絕</button>
+      <button class="btn primary" type="button" data-save-prefs>儲存設定</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
